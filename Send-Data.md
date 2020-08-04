@@ -1,6 +1,4 @@
 ```
-var dateConvert = require("../src/utils/dateConvert");
-
 var besc_client = require("besc-ess-nodejs-client");
 
 var projectCodeName = "project1";
