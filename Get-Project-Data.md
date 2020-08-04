@@ -1,7 +1,7 @@
 Setup all the declarations
 
 ```
-var besc_client = require("../src/index");
+var besc_client = require("besc-ess-nodejs-client");
 
 var projectCodeName = "project1";
 var projectAPIKey = "abc123";
