@@ -1,17 +1,18 @@
-besc-ESS-nodejs-client
+# besc-ESS-nodejs-client
 
 Please install all dependency first :
-
+```
 npm install
+```
 
 All working examples is inside the example folder
 
-v1.0.1
+**v1.0.1**
 
-Added checksum feature
+**Added checksum feature**
 
 For those who are not using this client, need to add in few header for it. Data send to ESS API need to be in json format as below and in orders :
-
+```js
 {
     "Project" : "",
     "DateTime" : "2019-05-23T06:00:00",
@@ -36,25 +37,23 @@ For those who are not using this client, need to add in few header for it. Data 
     "AverageRT": 88.0, 
     "Geolocation": "101.1212, 112.1133"
 }
+```
 
-Header
+## Header
 
 Content-Type
+- application/json
 
-    application/json
+**apikey**
+- the apikey string that get from BESC
 
-apikey
-
-    the apikey string that get from BESC
-
-checksum
-
-    need to be added in header
-    sha1 string of the whole json data
-    JSON.stringify(object)
+**checksum**
+- need to be added in header
+- sha1 string of the whole json data
+- JSON.stringify(object)
 
 As example for checksum,
-
+```js
 var object = {
     Project : "",
     DateTime : "2019-05-23T06:00:00",
@@ -82,4 +81,7 @@ var object = {
 
 var checksum = sha1( JSON.stringify(object) );
 
+```
 Then send the object as JSON to the ESS API.
+
+
