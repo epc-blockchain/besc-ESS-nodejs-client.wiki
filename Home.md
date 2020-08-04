@@ -1,5 +1,11 @@
 # besc-ESS-nodejs-client
 
+This client work as SDK with Data API of BESC Portal project.
+
+You can find the package at [npm repo](https://www.npmjs.com/package/besc-ess-nodejs-client) also.
+
+### To get started
+
 Please install all dependency first :
 ```
 npm install
