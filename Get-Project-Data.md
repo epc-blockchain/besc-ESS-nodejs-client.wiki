@@ -1,3 +1,5 @@
+Setup all the declarations
+
 ```
 var besc_client = require("../src/index");
 
